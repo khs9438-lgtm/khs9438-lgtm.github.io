@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>비트코인 매크로 노트</title>
+    <link>https://khs9438-lgtm.github.io/</link>
+    <description>매일 아침 비트코인 시세와 수급·유동성·신용 지표를 숫자로 정리하는 개인 기록.</description>
+    <language>ko</language>
+    <lastBuildDate>Thu, 17 Dec 2026 08:00:00 +0900</lastBuildDate>
+    <atom:link href="https://khs9438-lgtm.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>롱이 걷힌 자리에 숏이 쌓였다</title>
+      <link>https://khs9438-lgtm.github.io/posts/2026-12-17.html</link>
+      <guid isPermaLink="true">https://khs9438-lgtm.github.io/posts/2026-12-17.html</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+      <description>비트코인 $44,060(-2.09%), 장중 $42,507. 롱 청산 $381M 뒤에도 미결제약정은 $35.43B로 늘어 숏 빌드업으로 읽힙니다. 코인베이스 프리미엄 -0.133%(7일 연속 음수), ETF 4일 누적 -$777.8M. 추세 반전 4조건은 1/4.</description>
+    </item>
+  </channel>
+</rss>
