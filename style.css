@@ -151,6 +151,7 @@ a:hover {
   text-decoration: none;
   padding: 0.3rem 0.5rem;
   border-radius: 6px;
+  white-space: nowrap;
 }
 
 .header-nav a:hover {
@@ -431,6 +432,7 @@ table {
   width: 100%;
   border-collapse: collapse;
   font-size: 0.88rem;
+  line-height: 1.6;
   background: var(--surface);
 }
 
@@ -460,6 +462,71 @@ td.n {
   font-size: 0.84rem;
   letter-spacing: -0.03em;
   white-space: nowrap;
+}
+
+/* 항목·값 2열 표는 항목 열 폭을 고정 */
+.kv th {
+  width: 9rem;
+}
+
+/* 좁은 화면에서는 표를 세로로 펼침 */
+@media (max-width: 34rem) {
+  .table-wrap {
+    overflow-x: visible;
+    border: 0;
+    border-radius: 0;
+  }
+
+  table,
+  thead,
+  tbody,
+  tr,
+  th,
+  td {
+    display: block;
+    width: auto;
+  }
+
+  thead {
+    position: absolute;
+    left: -9999px;
+  }
+
+  tr {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+    padding: 0.55rem 0.85rem 0.6rem;
+    margin-bottom: 0.5rem;
+  }
+
+  th,
+  td {
+    border: 0;
+    padding: 0.05rem 0;
+    background: transparent;
+  }
+
+  thead tr {
+    border: 0;
+    padding: 0;
+    margin: 0;
+  }
+
+  th {
+    font-size: 0.74rem;
+    letter-spacing: 0.03em;
+    padding-bottom: 0.2rem;
+  }
+
+  td.n,
+  td {
+    white-space: normal;
+  }
+
+  td:last-child {
+    padding-top: 0.35rem;
+  }
 }
 
 /* 강조 상자 */
@@ -532,6 +599,29 @@ td.n {
   body {
     font-size: 16.5px;
     line-height: 1.76;
+  }
+
+  .site-header .wrap {
+    gap: 0.5rem;
+    padding-top: 0.9rem;
+    padding-bottom: 0.9rem;
+  }
+
+  .brand-name {
+    font-size: 0.96rem;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .header-nav {
+    gap: 0.1rem;
+  }
+
+  .header-nav a {
+    font-size: 0.82rem;
+    padding: 0.25rem 0.4rem;
   }
 
   main {
